@@ -1,6 +1,8 @@
 <br>Welkom op de wiki van Dalince en Kim (a.k.a. Herkansers die doen). </br>
 <br>Als team van twee personen hebben wij besloten om één wiki te maken gezien wij alle opdrachten met z'n tweeën hebben gemaakt.</br>
 
+<br>Ons team bestaat uit twee herkansers die alléén UbiComp nog hoeven te herkansen.</br>
+
 
 <br>**Bekijk hieronder onze wiki's.**</br>
 
