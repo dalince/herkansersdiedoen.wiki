@@ -1,8 +1,6 @@
 Bekijk hier de video: [Video](https://www.youtube.com/watch?v=kHC8KRdhE24)
 
-
-
-**De code die we hiervoor gebruikte:**
+<br>**De code die we hiervoor gebruikte:**</br>
 
 <br>int switchState = 0;</br>
 <br>int loopklaar = 0;</br>
@@ -26,36 +24,36 @@ Bekijk hier de video: [Video](https://www.youtube.com/watch?v=kHC8KRdhE24)
   <br>`digitalWrite(4,LOW); // blue led`</br>
   <br>`digitalWrite(5,LOW); // yellow led`</br>
   
-  <br>loopklaar = LOW;</br>
+  <br>`loopklaar = LOW;`</br>
 }
-else {
-  if (loopklaar == LOW){
-  `//when button is pressed`
-  digitalWrite(3,HIGH); // green led
-  digitalWrite(4,LOW); // blue led
-  digitalWrite(5,LOW); // yellow led
+<br>`else {`</br>
+  <br>`if (loopklaar == LOW){`</br>
+  <br>//when button is pressed</br>
+  <br>`digitalWrite(3,HIGH); // green led`</br>
+  <br>`digitalWrite(4,LOW); // blue led`</br>
+  <br>`digitalWrite(5,LOW); // yellow led`</br>
   
-  delay (250); // wait for a quater second
-  `//toggle the leds
-  digitalWrite(3,HIGH); // green led
-  digitalWrite(4,HIGH); // blue led
-  digitalWrite(5,LOW); // yellow led
-  delay (250); //wait for a quater second
+  <br>`delay (250); // wait for a quater second`</br>
+  <br>//toggle the leds</br>
+  <br>`digitalWrite(3,HIGH); // green led`</br>
+  <br>`digitalWrite(4,HIGH); // blue led`</br>
+  <br>`digitalWrite(5,LOW); // yellow led`</br>
+  <br>`delay (250); //wait for a quater second`</br>
   
   
-  `//toggle the leds`
-  digitalWrite(3,HIGH); // green led
-  digitalWrite(4,HIGH); // blue led
-  digitalWrite(5,HIGH); // yellow led
-  delay (250); //wait for a quater second
-  loopklaar = HIGH;
+  <br>//toggle the leds</br>
+  <br>`digitalWrite(3,HIGH); // green led`</br>
+  <br>`digitalWrite(4,HIGH); // blue led`</br>
+  <br>`digitalWrite(5,HIGH); // yellow led`</br>
+  <br>`delay (250); //wait for a quater second`</br>
+  <br>`loopklaar = HIGH;`</br>
   
   }
-  else {
-      digitalWrite(3,HIGH); // green led
-  digitalWrite(4,HIGH); // blue led
-  digitalWrite(5,HIGH); // yellow led
+  <br>`else {`</br>
+  <br>`digitalWrite(3,HIGH); // green led`</br>
+  <br>`digitalWrite(4,HIGH); // blue led`</br>
+  <br>`digitalWrite(5,HIGH); // yellow led`</br>
   }
   
 }
-`}// go back to the beginning of the loop`
+<br>}// go back to the beginning of the loop</br>
