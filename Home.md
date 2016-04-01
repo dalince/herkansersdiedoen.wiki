@@ -6,5 +6,5 @@
 <br>[01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
 <br>[02 Tegenstellingen](https://github.com/dalince/herkansersdiedoen/wiki/02-Tegenstellingen)</br>
 <br>[03 Arduino can you feel me](https://github.com/dalince/herkansersdiedoen/wiki/03-Arduino:-can-you-feel-me%3F)</br>
-<br>[04 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
+<br>[04 Concept & Deelvragen](https://github.com/dalince/herkansersdiedoen/wiki/04-Concept-&-Deelvragen)</br>
 <br>[05 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
