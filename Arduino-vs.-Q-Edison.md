@@ -23,7 +23,9 @@ pinMode(2,INPUT);
 if(switchState == LOW){
   //button is not pressed
   `digitalWrite(3,LOW); // green led`
-  `digitalWrite(4,LOW); // blue led`
+  
+`digitalWrite(4,LOW); // blue led`
+
   `digitalWrite(5,LOW); // yellow led`
   
   loopklaar = LOW;
