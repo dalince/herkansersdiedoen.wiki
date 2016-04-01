@@ -13,14 +13,14 @@ Met dit product wordt een groot probleem van online daten opgelost. Het catfishe
 
 
 **Deelvragen:**
-Wanneer moet hij stoppen met schokjes geven?
-Wat als je naast een knappe collega zit? Blijft hij dan afgaan?
-Op wat voor manier wordt feedback gegeven?
-Wordt er een graad van aantrekkelijkheid gemeten? (schaal 1 t/m 5?, hoe? Lampjes?)
-Wat is de afstand waarop gereageerd moet worden? (5 meter, 10 meter, 20 meter?)
-Hoe weet het product bij welke mensen hij een reactie moet geven (bijv. niet een vrouw bij een andere vrouw als zij op mannen vallen of andersom)
-Hoe ziet je profiel eruit?
-Hoe draag je het product bij je?
-Als er lampjes gebruikt worden, wat voor kleur moeten deze dan zijn?
-Kan het product uitgeschakeld worden?
-Wat moet je kunnen instellen? (leeftijd, geslacht, maximale afstand) 
+<br>• Wanneer moet hij stoppen met schokjes geven?</br>
+<br>• Wat als je naast een knappe collega zit? Blijft hij dan afgaan?</br>
+<br>• Op wat voor manier wordt feedback gegeven?</br>
+<br>• Wordt er een graad van aantrekkelijkheid gemeten? (schaal 1 t/m 5?, hoe? Lampjes?)</br>
+<br>• Wat is de afstand waarop gereageerd moet worden? (5 meter, 10 meter, 20 meter?)</br>
+<br>• Hoe weet het product bij welke mensen hij een reactie moet geven (bijv. niet een vrouw bij een andere vrouw als zij op mannen vallen of andersom)</br>
+<br>• Hoe ziet je profiel eruit?</br>
+<br>• Hoe draag je het product bij je?</br>
+<br>• Als er lampjes gebruikt worden, wat voor kleur moeten deze dan zijn?</br>
+<br>• Kan het product uitgeschakeld worden?</br>
+<br>• Wat moet je kunnen instellen? (leeftijd, geslacht, maximale afstand) </br>
