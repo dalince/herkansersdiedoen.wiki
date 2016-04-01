@@ -1,6 +1,4 @@
-[Video_01](https://www.youtube.com/watch?v=kHC8KRdhE24)
-
-`https://www.youtube.com/watch?v=kHC8KRdhE24`
+Bekijk hier de video: [Video](https://www.youtube.com/watch?v=kHC8KRdhE24)
 
 De code die we hiervoor gebruikte:
 
