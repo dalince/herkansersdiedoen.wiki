@@ -6,4 +6,4 @@ Bekijk hier de video: [Product](https://www.youtube.com/watch?v=jZUmu4bqgEo)
 
 ![Poster 2](http://puu.sh/o22sk/8f181875bd.png)
 
-![Product](http://puu.sh/o22wM/0821a98664.png)
+![Product](http://puu.sh/o22zz/8139521cb3.png)
