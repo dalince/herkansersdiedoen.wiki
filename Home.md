@@ -1,1 +1,1 @@
-Welcome op de herkansersdiedoen wiki!
+[01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen.wiki.git)
