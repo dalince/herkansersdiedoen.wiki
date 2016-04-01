@@ -1,11 +1,13 @@
 Bekijk hier de video: [Video](https://www.youtube.com/watch?v=kHC8KRdhE24)
 
-De code die we hiervoor gebruikte:
+
+
+**De code die we hiervoor gebruikte:**
 
 int switchState = 0;
 int loopklaar = 0;
 
-void setup() {
+`void setup() {`
   // put your setup code here, to run once:
 pinMode(3,OUTPUT);
 pinMode(4,OUTPUT);
@@ -14,31 +16,31 @@ pinMode(2,INPUT);
 
 }
 
-void loop() {
+`void loop() {`
   // put your main code here, to run repeatedly:
-switchState = digitalRead (2);
+`switchState = digitalRead (2);`
 
 if(switchState == LOW){
   //button is not pressed
-  digitalWrite(3,LOW); // green led
-  digitalWrite(4,LOW); // blue led
-  digitalWrite(5,LOW); // yellow led
+  `digitalWrite(3,LOW); // green led`
+  `digitalWrite(4,LOW); // blue led`
+  `digitalWrite(5,LOW); // yellow led`
   
   loopklaar = LOW;
 }
 else {
-  if (loopklaar == LOW){
+  `if (loopklaar == LOW){`
   //when button is pressed
-   digitalWrite(3,HIGH); // green led
-  digitalWrite(4,LOW); // blue led
-  digitalWrite(5,LOW); // yellow led
+  `digitalWrite(3,HIGH); // green led`
+  `digitalWrite(4,LOW); // blue led`
+  `digitalWrite(5,LOW); // yellow led`
   
-  delay (250); // wait for a quater second
+  `delay (250); // wait for a quater second
   //toggle the leds
-  digitalWrite(3,HIGH); // green led
-  digitalWrite(4,HIGH); // blue led
-  digitalWrite(5,LOW); // yellow led
-  delay (250); //wait for a quater second
+  `digitalWrite(3,HIGH); // green led`
+  `digitalWrite(4,HIGH); // blue led`
+  `digitalWrite(5,LOW); // yellow led`
+  `delay (250); //wait for a quater second`
   
   
   //toggle the leds
