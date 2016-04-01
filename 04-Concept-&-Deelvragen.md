@@ -1,7 +1,7 @@
-**Customizable ring**
+<br>**Customizable ring**</br>
 In deze ring zit de hartslagmeter en de chip.. de chip meet of er mensen in de buurt zijn zodra er iemand in de buurt is die bij je profiel past krijg je lichte schokjes (deze zijn niet pijnlijk). Hoe dichterbij je komt hoe sneller de schokjes achter elkaar komen. Raak je de hand van de andere persoon aan dan is de connectie gemaakt en stoppen de schokjes.
 
-**stappen**
+<br>**stappen**</br>
 is er iemand in de buurt met hetzelfde product
 past deze binnen je profiel
 schaal 1/5.. tot en met 2 doet hij niks, bij 3 of meer krijg je schokjes.
