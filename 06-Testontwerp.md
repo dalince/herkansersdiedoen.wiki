@@ -17,7 +17,7 @@ De lampjes gingen na elkaar aan waardoor er een opbouw ontstond.
 
 Tijdens test 2 hebben we het knopje van test 1 vervangen door een temperatuur sensor. Door deze sensor moest ook een code iets aangepast worden. Dit omdat we het effect van de lampjes opbouw wilde behouden. Naar mate de sensor warmer werd (door de lichaamstemperatuur van de vinger) gingen er meer lampjes branden. Dit was best lastig testen door dat het op de RDM Kade erg koud is in de "lokalen". Uiteindelijk na veel op de vingers te blazen is het wel gelukt om goed te testen. 
 
-**Test 3 - Lampjes laten branden door middel van een hartslag meter. **
+**Test 3 - Lampjes laten branden door middel van een hartslag meter.**
 
 ![lamphart](http://puu.sh/o21yK/9ca26b22a8.png)
 
