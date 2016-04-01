@@ -46,7 +46,7 @@
 <br>• Eten afhalen > Eten koken</br>
 <br>• Boom > Tafel</br>
 <br>• Computer > Laptop</br>
-<br>• Date > Relatie </br>
+<br>• Single > Relatie </br>
 <br>• Uitgaan > Thuis zijn</br>
 <br>• Inbellen > Wifi</br>
 <br>• SMS > Whatsappen</br>
@@ -65,4 +65,4 @@
 <br>• Tijdschrift > App</br>
 
 
-_**<br>Gekozen overgang: Date > Relatie </br>**_
+_**<br>Gekozen overgang: Single > Relatie </br>**_
