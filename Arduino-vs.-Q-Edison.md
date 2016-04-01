@@ -7,12 +7,12 @@ Bekijk hier de video: [Video](https://www.youtube.com/watch?v=kHC8KRdhE24)
 int switchState = 0;
 int loopklaar = 0;
 
-void setup() {
-  <br>`// put your setup code here, to run once:`</br>
-<br>pinMode(3,OUTPUT);</br>
-pinMode(4,OUTPUT);
-pinMode(5,OUTPUT);
-pinMode(2,INPUT);
+<br>`void setup() {`</br>
+  <br>// put your setup code here, to run once:</br>
+<br>`pinMode(3,OUTPUT);`</br>
+<br>`pinMode(4,OUTPUT)`;</br>
+<br>`pinMode(5,OUTPUT)`;</br>
+<br>`pinMode(2,INPUT)`;</br>
 
 }
 
