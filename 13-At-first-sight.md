@@ -1,1 +1,1 @@
-Bekijk hier de video: [video](<iframe width="420" height="315" src="https://www.youtube.com/embed/jZUmu4bqgEo" frameborder="0" allowfullscreen></iframe>)
+Bekijk hier de video: [Product](https://www.youtube.com/watch?v=jZUmu4bqgEo)
