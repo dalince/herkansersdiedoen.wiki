@@ -1,3 +1,5 @@
+<br>Welkom op de wiki van Dalince en Kim (aka Herkansers die doen). Bekijk hieronder onze wiki's.</br>
+
 <br>[01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
 <br>[02 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
 <br>[03 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
