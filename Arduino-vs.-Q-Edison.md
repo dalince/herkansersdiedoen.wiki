@@ -9,7 +9,7 @@ int loopklaar = 0;
 
 void setup() {
   <br>`// put your setup code here, to run once:`</br>
-pinMode(3,OUTPUT);
+<br>pinMode(3,OUTPUT);</br>
 pinMode(4,OUTPUT);
 pinMode(5,OUTPUT);
 pinMode(2,INPUT);
@@ -17,8 +17,8 @@ pinMode(2,INPUT);
 }
 
 void loop() {
-  `// put your main code here, to run repeatedly:`
-switchState = digitalRead (2);
+  <br>`// put your main code here, to run repeatedly:`</br>
+<br>switchState = digitalRead (2);</br>
 
 if(switchState == LOW){
   `//button is not pressed`
