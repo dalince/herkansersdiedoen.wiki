@@ -5,9 +5,9 @@
 <br>**Bekijk hieronder onze wiki's.**</br>
 
 
-[01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)
-[02 Tegenstellingen](https://github.com/dalince/herkansersdiedoen/wiki/02-Tegenstellingen)
-[03 Arduino: can you feel me?](https://github.com/dalince/herkansersdiedoen/wiki/03-Arduino:-can-you-feel-me%3F)
-[04 Concept & Deelvragen](https://github.com/dalince/herkansersdiedoen/wiki/04-Concept-&-Deelvragen)
-[05 Probleem opdelen](https://github.com/dalince/herkansersdiedoen/wiki/05-Probleem-opdelen-(nog-doen))
-[06 Testontwerp](https://github.com/dalince/herkansersdiedoen/wiki/06-Testontwerp-(nog-doen))
+<br>[01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)</br>
+<br>[02 Tegenstellingen](https://github.com/dalince/herkansersdiedoen/wiki/02-Tegenstellingen)</br>
+<br>[03 Arduino: can you feel me?](https://github.com/dalince/herkansersdiedoen/wiki/03-Arduino:-can-you-feel-me%3F)</br>
+<br>[04 Concept & Deelvragen](https://github.com/dalince/herkansersdiedoen/wiki/04-Concept-&-Deelvragen)</br>
+<br>[05 Probleem opdelen](https://github.com/dalince/herkansersdiedoen/wiki/05-Probleem-opdelen-(nog-doen))</br>
+<br>[06 Testontwerp](https://github.com/dalince/herkansersdiedoen/wiki/06-Testontwerp-(nog-doen))</br>
