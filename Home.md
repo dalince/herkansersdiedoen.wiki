@@ -1,1 +1,1 @@
-[01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen.wiki.git)
+# [01 Arduino vs. Q Edison](https://github.com/dalince/herkansersdiedoen/wiki/01-Arduino-vs.-Q-Edison)
