@@ -1,4 +1,4 @@
-![LoveGety](https://upload.wikimedia.org/wikipedia/hu/3/3e/Loveget.jpg)
+![LoveGety](http://puu.sh/o28vh/b67a0107dd.png)
 
 <br>**Lovegety**</br>
 
