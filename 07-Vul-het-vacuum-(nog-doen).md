@@ -1,6 +1,19 @@
-**Vul het vacuum**
-Als jullie concept op de markt komt, zal het een onderdeel uitmaken van een ecosysteem van Internet of Things producten. Ga tijdens deze één-na-laatste ontwerpfase (naast het ontwerpen) ook op zoek naar relevante producten in dit ecosysteem.
+![LoveGety](https://upload.wikimedia.org/wikipedia/hu/3/3e/Loveget.jpg)
 
-Als startpunt kun je de periodieke tabel van enchanted objects gebruiken, of de Works with Nest producten.
+**Lovegety**
+De lovegety, een uitvinding uit Japan. Gemaakt in februari 1998.
 
-Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+![NodRing](http://www.wired.com/wp-content/uploads/2014/05/Nod_Glamour-shot.jpg)
+
+<br>**NOD Ring**</br>
+<br>https://nod.com/</br>
+
+![TrueLoveBra](http://i.telegraph.co.uk/multimedia/archive/02804/bra_2804193b.jpg)
+
+<br>**True Love Bra**</br>
+<br>http://www.fastcodesign.com/3026034/the-future-of-wearable-tech-getting-nerds-laid</br>
+
+![Moondust](http://c.fastcompany.net/multisite_files/fastcompany/imagecache/slideshow_large/slideshow/2014/02/3026462-slide-lunarmoondust6.jpg)
+
+<br>**Lunar Moondust**</br>
+<br>http://www.fastcodesign.com/3026462/lunar-taps-interns-to-help-make-dating-less-awful/6</br>
