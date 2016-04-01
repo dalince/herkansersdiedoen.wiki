@@ -1,7 +1,8 @@
 ![LoveGety](https://upload.wikimedia.org/wikipedia/hu/3/3e/Loveget.jpg)
 
 <br>**Lovegety**</br>
-<br>De lovegety, een uitvinding uit Japan. Gemaakt in februari 1998.</br>
+<br>De lovegety, een uitvinding uit Japan. Gemaakt in februari 1998. Er werden in totaal zo'n 1.300.000 stuks van verkocht a 21 dolar. Het product was bedoeld om mensen aan elkaar te koppelen als deze bij elkaar in de buurt komen. Het was het eerste systeem dat probeerde om "digitaal kennismaken" weg te krijgen van een scherm.</br>
+<br> Kort gezegd is dit product de moeder van ons idee. Het concept elkaar ontmoeten in de echte wereld was de basis van ons concept en daarop zijn we verder gegaan tot we met een concept kwamen wat te realiseren is.</br>
 
 ![NodRing](http://www.wired.com/wp-content/uploads/2014/05/Nod_Glamour-shot.jpg)
 
