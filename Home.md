@@ -12,3 +12,8 @@
 <br>[05 Probleem opdelen](https://github.com/dalince/herkansersdiedoen/wiki/05-Probleem-opdelen-(nog-doen))</br>
 <br>[06 Testontwerp](https://github.com/dalince/herkansersdiedoen/wiki/06-Testontwerp-(nog-doen))</br>
 <br>[07 Vul het vacuum](https://github.com/dalince/herkansersdiedoen/wiki/07-Vul-het-vacuum-(nog-doen))</br>
+<br>[08 Voorbij het vacuum](https://github.com/dalince/herkansersdiedoen/wiki/08-Voorbij-het-vacuum-(nog-doen))</br>
+<br>[09 Sensor, open u!](https://github.com/dalince/herkansersdiedoen/wiki/09-Sensor,-open-u!)</br>
+<br>[10 Stip aan de horizon 1](https://github.com/dalince/herkansersdiedoen/wiki/10-Stip-aan-de-horizon-1)</br>
+<br>[11 Stip aan de horizon 2](https://github.com/dalince/herkansersdiedoen/wiki/11-Stip-aan-de-horizon-2)</br>
+<br>[12 Arduino pc interface](https://github.com/dalince/herkansersdiedoen/wiki/12-Arduino-pc-interface)</br>
