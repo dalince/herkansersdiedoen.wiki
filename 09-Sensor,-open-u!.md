@@ -15,6 +15,7 @@ Door in de sensor te knijpen voelt de sensor de temperatuur.</br>
 <br>wat is een alternatief, als je het niet aan de praat krijgt?
 De technische eigenschappen van deze sensor is het meten van de temperatuur wanneer de sensor in aanraking komt met een andere temperatuur. Deze sensor is meerdere malen getest en zal zeker werken. Het is namelijk een makkelijk werkende sensor.</br>
 
+![Pulse sensor](https://cdn.sparkfun.com//assets/parts/7/5/5/9/11574-01.jpg)
 
 **Pulse sensor**
 
