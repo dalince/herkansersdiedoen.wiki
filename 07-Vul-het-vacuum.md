@@ -1,7 +1,7 @@
 ![LoveGety](https://upload.wikimedia.org/wikipedia/hu/3/3e/Loveget.jpg)
 
-**Lovegety**
-De lovegety, een uitvinding uit Japan. Gemaakt in februari 1998.
+<br>**Lovegety**</br>
+<br>De lovegety, een uitvinding uit Japan. Gemaakt in februari 1998.</br>
 
 ![NodRing](http://www.wired.com/wp-content/uploads/2014/05/Nod_Glamour-shot.jpg)
 
