@@ -19,4 +19,5 @@
 <br>[10 Stip aan de horizon 1](https://github.com/dalince/herkansersdiedoen/wiki/10-Stip-aan-de-horizon-1)</br>
 <br>[11 Stip aan de horizon 2](https://github.com/dalince/herkansersdiedoen/wiki/11-Stip-aan-de-horizon-2)</br>
 <br>[12 Arduino pc interface](https://github.com/dalince/herkansersdiedoen/wiki/12-Arduino-pc-interface)</br>
-<br>[13 At first sight](https://github.com/dalince/herkansersdiedoen/wiki/13-At-first-sight)</br>
+<br>[13 Inspiraite & Concurenten](https://github.com/dalince/herkansersdiedoen/wiki/13-Inspiratie-Concurenten)</br>
+<br>[14 At first sight](https://github.com/dalince/herkansersdiedoen/wiki/13-At-first-sight)</br>
