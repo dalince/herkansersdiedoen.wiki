@@ -4,8 +4,8 @@ Bekijk hier de video: [Video](https://www.youtube.com/watch?v=kHC8KRdhE24)
 
 **De code die we hiervoor gebruikte:**
 
-int switchState = 0;
-int loopklaar = 0;
+<br>int switchState = 0;</br>
+<br>int loopklaar = 0;</br>
 
 <br>`void setup() {`</br>
   <br>// put your setup code here, to run once:</br>
@@ -16,17 +16,17 @@ int loopklaar = 0;
 
 }
 
-void loop() {
-  <br>`// put your main code here, to run repeatedly:`</br>
-<br>switchState = digitalRead (2);</br>
+<br>`void loop() {`</br>
+  <br>// put your main code here, to run repeatedly:</br>
+<br>`switchState = digitalRead (2);`</br>
 
-if(switchState == LOW){
-  `//button is not pressed`
-  digitalWrite(3,LOW); // green led
-  digitalWrite(4,LOW); // blue led
-  digitalWrite(5,LOW); // yellow led
+<br>`if(switchState == LOW){`</br>
+  <br>//button is not pressed</br>
+  <br>`digitalWrite(3,LOW); // green led`</br>
+  <br>`digitalWrite(4,LOW); // blue led`</br>
+  <br>`digitalWrite(5,LOW); // yellow led`</br>
   
-  loopklaar = LOW;
+  <br>loopklaar = LOW;</br>
 }
 else {
   if (loopklaar == LOW){
