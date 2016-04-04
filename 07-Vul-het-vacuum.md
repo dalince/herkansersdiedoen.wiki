@@ -44,5 +44,10 @@ In theorie lijkt ons concept hierop. Ook wij gaan opzoek naar liefde doormiddel 
 
 ![Moondust](http://c.fastcompany.net/multisite_files/fastcompany/imagecache/slideshow_large/slideshow/2014/02/3026462-slide-lunarmoondust6.jpg)
 
-<br>**Lunar Moondust**</br>
-<br>http://www.fastcodesign.com/3026462/lunar-taps-interns-to-help-make-dating-less-awful/6</br>
+<br>**Connect**</br>
+
+De makers van Connect (Lunar Moondust) zijn er van overtuigd dat de "ware" vinden door hem of haar te beoordelen op uiterlijk via een datingapp niet de juiste aanpak is. Er zijn 2 soorten liefde: Fysical love en Digital love. De apps focussen zich meer op digitale liefde terwijl Connect zich richt op de fysieke liefde. 
+
+Een van de dingen die datingapps wel goed doen is het geven van zelfverzekerdheid, met andere mensen praten via het internet is voor veel mensen een stuk minder eng dan praten in het echte leven. De Connect armband helpt net als ons concept om twee vreemde makkelijk met elkaar in gesprek te laten gaan. 
+
+De armband stel je geheel zelf samen, je profiel bestaat uit losse blokjes die elk wat anders betekenen, deze voeg je toe aan je armband. De blokjes staan voor jou persoonlijkheid. Deze vormen direct een leuke gesprekstof. 
