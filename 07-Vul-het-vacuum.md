@@ -15,7 +15,6 @@ Kort gezegd is dit product de moeder van ons idee. Het concept elkaar ontmoeten 
 ![NodRing](http://www.wired.com/wp-content/uploads/2014/05/Nod_Glamour-shot.jpg)
 
 <br>**NOD Ring**</br>
-<br>https://nod.com/</br>
 
 De NOD Ring is een wearable waarmee je technologische apparaten kan aansturen. Het werkt in feite als een soort van afstandsbediening. Door middel van vingerbewegingen geef je aan wat je wil gaan doen. Ook zit er een klein touchpad aan de onderkant waarmee je kunt klikken.
 
@@ -31,8 +30,10 @@ Ons concept bestaat uit een ring, en NOD is een goed voorbeeld van wat voor tech
 ![TrueLoveBra](http://i.telegraph.co.uk/multimedia/archive/02804/bra_2804193b.jpg)
 
 <br>**True Love Bra**</br>
-<br>http://www.fastcodesign.com/3026034/the-future-of-wearable-tech-getting-nerds-laid</br>
 
+Deze bh meet of je echt verliefd bent op degene waar je mee samen bent. Doormiddel van verschillende factoren waaronder een hartslagmeter, aan de hand van deze hartslag berekend hij de kansen op ware liefde. Ben je niet echt verliefd op degene die tegenover je staat dan gaat de bh niet open, alleen ware liefde kan deze bh openen.
+
+In theorie lijkt ons concept hierop. Ook wij gaan opzoek naar liefde doormiddel van een hartslagmeter. Door middel van deze hartslag berekend de ring hoe erg je bent aangetrokken tot deze persoon en of je wel of geen contact zou moeten maken met deze mogelijke match.
 
 
 <br></br>
