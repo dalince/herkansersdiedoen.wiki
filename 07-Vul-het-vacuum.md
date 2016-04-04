@@ -11,6 +11,10 @@ Kort gezegd is dit product de moeder van ons idee. Het concept elkaar ontmoeten 
 <br>**NOD Ring**</br>
 <br>https://nod.com/</br>
 
+De NOD Ring is een wearable waarmee je technologische apparaten kan aansturen. Het werkt in feite als een soort van afstandsbediening. Door middel van vingerbewegingen geef je aan wat je wil gaan doen. Ook zit er een klein touchpad aan de onderkant waarmee je kunt klikken.
+
+Ons concept bestaat uit een ring, en NOD is een goed voorbeeld van wat voor technologie er wel niet in een kleine ring past. Dat is ook het mooie aan dit product, dat het zo klein en toegankelijk blijft.
+
 ![TrueLoveBra](http://i.telegraph.co.uk/multimedia/archive/02804/bra_2804193b.jpg)
 
 <br>**True Love Bra**</br>
