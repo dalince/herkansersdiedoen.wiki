@@ -15,7 +15,7 @@ Van te voren maak je thuis een profiel aan. Hierbij geef je aan wat jou geslacht
 
 Met dit product wordt een groot probleem van online daten opgelost. Het catfishen. De angst of degene aan de andere kant van het scherm wel echt is wie hij zegt te zijn. Voor veel mensen redenen om uiteindelijk niet door te zetten met een date waardoor kansen misgelopen worden.
 
-
+<br></br>
 **Deelvragen:**
 <br>• Wanneer moet hij stoppen met schokjes geven?</br>
 <br>• Wat als je naast een knappe collega zit? Blijft hij dan afgaan?</br>
