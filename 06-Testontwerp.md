@@ -9,13 +9,14 @@
 
 Tijdens deze test hebben we 3 verschillende lampjes laten branden door middel van een druk knopje. 
 De lampjes gingen na elkaar aan waardoor er een opbouw ontstond. 
-
+<br></br>
 
 **Test 2 - Lampjes laten branden door middel van een temperatuursensor.**
 
 ![Lamptemp](http://puu.sh/o21kg/b577f540ec.png) 
 
 Tijdens test 2 hebben we het knopje van test 1 vervangen door een temperatuur sensor. Door deze sensor moest ook een code iets aangepast worden. Dit omdat we het effect van de lampjes opbouw wilde behouden. Naar mate de sensor warmer werd (door de lichaamstemperatuur van de vinger) gingen er meer lampjes branden. Dit was best lastig testen door dat het op de RDM Kade erg koud is in de "lokalen". Uiteindelijk na veel op de vingers te blazen is het wel gelukt om goed te testen. 
+<br></br>
 
 **Test 3 - Lampjes laten branden door middel van een hartslag meter.**
 
