@@ -6,6 +6,10 @@ De lovegety, een uitvinding uit Japan. Gemaakt in februari 1998. Er werden in to
 
 Kort gezegd is dit product de moeder van ons idee. Het concept elkaar ontmoeten in de echte wereld was de basis van ons concept en daarop zijn we verder gegaan tot we met een concept kwamen wat te realiseren is.
 
+
+***
+
+
 ![NodRing](http://www.wired.com/wp-content/uploads/2014/05/Nod_Glamour-shot.jpg)
 
 <br>**NOD Ring**</br>
